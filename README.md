@@ -13,3 +13,7 @@ This plugin is intended for programmers who use the Netwide Assembler (NASM) and
 ## Why I created this plugin
 I had problems with other NASM plugins I used before, so I thought: "If you don't like the available plugins, build your own."  
 Since I know Java, I decided to write it myself — and because I like a challenge, I used only Java.
+
+# Contributing-Info
+
+This Repo is just a mirror of the latest Version. I just Update it with a new Release
